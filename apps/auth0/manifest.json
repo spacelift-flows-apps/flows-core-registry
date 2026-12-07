@@ -1,0 +1,5 @@
+{
+  "name": "Auth0",
+  "description": "Manage Auth0 users, roles and groups from your flows. Search, block and delete users, look up their roles and group memberships, call any Management API endpoint, and react to Auth0 log events such as logins and user deletions as they happen.",
+  "color": "#000000"
+}
